@@ -1,0 +1,44 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build",
+            "type": "shell",
+            "command": "make",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$gcc"],
+            "detail": "编译项目 (arm-none-eabi-gcc)"
+        },
+        {
+            "label": "Clean",
+            "type": "shell",
+            "command": "make clean",
+            "group": "build",
+            "detail": "清除编译产物"
+        },
+        {
+            "label": "Flash",
+            "type": "shell",
+            "command": "make flash",
+            "group": "build",
+            "detail": "通过 OpenOCD 烧录固件"
+        },
+        {
+            "label": "Size",
+            "type": "shell",
+            "command": "make size",
+            "group": "build",
+            "detail": "显示固件大小"
+        },
+        {
+            "label": "Format",
+            "type": "shell",
+            "command": "make format",
+            "group": "build",
+            "detail": "格式化代码 (clang-format)"
+        }
+    ]
+}

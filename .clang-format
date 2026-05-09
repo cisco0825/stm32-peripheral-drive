@@ -1,0 +1,68 @@
+# ===========================================================================
+# STM32 Peripheral Drive Project - Clang-Format Configuration
+# ===========================================================================
+# 本文件定义了统一的代码格式化规则，确保项目代码风格一致。
+# 使用方法：clang-format -i src/*.c inc/*.h
+# VS Code 插件：安装 "Clang-Format" 扩展后自动生效。
+# ===========================================================================
+
+Language: Cpp
+BasedOnStyle: LLVM
+
+# ----------------------------- 缩进设置 ------------------------------------
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+IndentCaseLabels: true
+IndentPPDirectives: None
+NamespaceIndentation: None
+ContinuationIndentWidth: 4
+
+# ----------------------------- 对齐设置 ------------------------------------
+AlignAfterOpenBracket: Align
+AlignConsecutiveAssignments: false
+AlignConsecutiveMacros: true
+AlignEscapedNewlines: Left
+AlignOperands: true
+AlignTrailingComments: true
+
+# ----------------------------- 大括号风格 -----------------------------------
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterClass: false
+  AfterControlStatement: false
+  AfterEnum: false
+  AfterFunction: true
+  AfterStruct: false
+  AfterUnion: false
+  BeforeElse: false
+  BeforeWhile: false
+
+# ----------------------------- 列宽限制 ------------------------------------
+ColumnLimit: 100
+
+# ----------------------------- 空格设置 ------------------------------------
+SpaceAfterCStyleCast: false
+SpaceBeforeAssignmentOperators: true
+SpaceBeforeParens: ControlStatements
+SpaceInEmptyParentheses: false
+SpacesInParentheses: false
+SpacesInSquareBrackets: false
+
+# ----------------------------- 换行设置 ------------------------------------
+AllowShortBlocksOnASingleLine: false
+AllowShortCaseLabelsOnASingleLine: false
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: false
+AllowShortLoopsOnASingleLine: false
+AlwaysBreakAfterReturnType: None
+BinPackArguments: true
+BinPackParameters: true
+BreakBeforeBinaryOperators: None
+BreakBeforeTernaryOperators: true
+
+# ----------------------------- 其他设置 ------------------------------------
+InsertBraces: false
+PointerAlignment: Right
+ReflowComments: true
+SortIncludes: false

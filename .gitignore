@@ -1,0 +1,58 @@
+# ========================= Build Outputs =========================
+build/
+*.o
+*.elf
+*.hex
+*.bin
+*.map
+*.lst
+*.d
+
+# ========================= IDE Files =============================
+# Keil MDK
+*.uvoptx
+*.uvguix*
+*.bak
+*.dep
+Listings/
+Objects/
+RTE/
+*.scvd
+
+# IAR EWARM
+*.xcl
+*.dbgdt
+*.dni
+*.wsdt
+Debug/
+Release/
+
+# Eclipse
+.cproject
+.project
+.settings/
+Debug/
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/c_cpp_properties.json
+
+# CLion / CMake
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# ========================= OS Files ==============================
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# ========================= Documentation Build ====================
+docs/_build/
+docs/doxygen_output/
